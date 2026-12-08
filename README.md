@@ -6,9 +6,6 @@
 
 - 🌱 Learning: Machine Learning, Applied Econometrics
 
-### Featured project
-
-<a href="https://github.com/sachinth19/research-desk"><img src="https://github-stats-extended.vercel.app/api/pin/?username=sachinth19&repo=research-desk&hide_border=true" alt="Research Desk" /></a>
 
 ### Languages and Tools
 
