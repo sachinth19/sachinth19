@@ -4,4 +4,4 @@
 
 ### Languages and Tools
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sachinth19&layout=compact&langs_count=8)
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=sachinth19&layout=compact&langs_count=8)
